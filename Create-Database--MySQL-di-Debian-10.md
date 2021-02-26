@@ -24,7 +24,7 @@ Langkah-langkah :
 
 4. Login ke mysql menggunakan user root. Lalu buat Database yang kalian mau gunakan.
 
-> Command : *mysql -u root -p*, *create database nama;*
+> Command : *mysql -u root -p* | *create database nama;*
 
 ![Screenshot_7](https://user-images.githubusercontent.com/75656539/109299379-96afcb80-7867-11eb-84d7-d98e4fdd07e9.png)
 
@@ -36,7 +36,7 @@ Langkah-langkah :
 
 6. Buat tabel dan field yang telah kalian rancang dengan rumus nya.
 
-> Command : *create table nama (*, *namafield tipedata(value range) NOT NULL/NULL,*, *PRIMARY KEY (Namafield)*
+> Command : *create table nama (* | *namafield tipedata(value range) NOT NULL/NULL,* | *PRIMARY KEY (Namafield)*
 
 ![Screenshot_9](https://user-images.githubusercontent.com/75656539/109299773-379e8680-7868-11eb-8d35-6d1d4c7ec7bc.png)
 
@@ -44,7 +44,7 @@ Langkah-langkah :
 
 7. Insert data ke field pada tabel yang telah dibuat. Jika sudah di insert langsung dicek dengan select.
 
-> Command : *insert into table (field1,field2,field3,.....)*, *values (data1,data2,data3,......);*, *select * from table;*
+> Command : *insert into table (field1,field2,field3,.....)* | *values (data1,data2,data3,......);* | *select * from table;*
 
 ![Screenshot_10](https://user-images.githubusercontent.com/75656539/109300955-ce1f7780-7869-11eb-9478-0718959a99d2.png)
 
@@ -56,18 +56,18 @@ Langkah-langkah :
 
 8. Delete satu baris data pada field dengan karakteristik.
 
-> Command : *delete from table where field='data';*, untuk menghapus semua data pada table *delete from table;*
+> Command : *delete from table where field='data';* | untuk menghapus semua data pada table *delete from table;*
 
 ![Screenshot_18](https://user-images.githubusercontent.com/75656539/109301212-3c643a00-786a-11eb-9c68-e8d9c3a6ad87.png)
 
 9. Menambahkan field pada tabel.
 
-> Command : *alter table namatable*, *add namafield tipedata(value range);*
+> Command : *alter table namatable* | *add namafield tipedata(value range);*
 
 ![Screenshot_20](https://user-images.githubusercontent.com/75656539/109301481-9a911d00-786a-11eb-8c7f-aeb156795380.png)
 
 10. Update data pada tabel.
 
-> Command : *update namatable*, *set field='data';*
+> Command : *update namatable* | *set field='data';*
 
 ![Screenshot_21](https://user-images.githubusercontent.com/75656539/109301657-d4faba00-786a-11eb-9b0e-16b034a28275.png)
