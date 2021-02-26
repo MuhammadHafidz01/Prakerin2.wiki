@@ -36,7 +36,7 @@ Langkah-langkah konfigurasi :
 
 7. Buat table beserta field dengan memasukan rumus yang sudah dibuat.
 
-> Rumus : Buat tabel (**Create table nama (**), Buat field (**nama tipedata(values range) NOT NULL/NULL ;**)
+> Rumus : Buat tabel (**Create table nama (**) | Buat field (**nama tipedata(values range) NOT NULL/NULL ;**)
 
 ![Screenshot_6](https://user-images.githubusercontent.com/75656539/109264591-cb0b9380-7837-11eb-937d-88f5026ffa24.png)
 
@@ -48,7 +48,7 @@ NULL = nilai pada field tersebut boleh kosong/tidak diisi.
 
 8. Insert data field pada tabel.
 
-> Command : **insert into tabel (field 1,field 2,field 3,.....)**, **values(data 1,data 2,data 3,....);**
+> Command : **insert into tabel (field 1,field 2,field 3,.....)** | **values(data 1,data 2,data 3,....);**
 
 ![Screenshot_6 1](https://user-images.githubusercontent.com/75656539/109264598-ccd55700-7837-11eb-97dc-103778b401c5.png)
 
@@ -60,7 +60,7 @@ NULL = nilai pada field tersebut boleh kosong/tidak diisi.
 
 10. Menambahkan field baru pada tabel.
 
-> Command : **alter table nama**, **add nama tipedata(value range);**
+> Command : **alter table nama** | **add nama tipedata(value range);**
 
 ![Screenshot_11](https://user-images.githubusercontent.com/75656539/109267015-7ec25280-783b-11eb-8a51-d9820e7d8bf2.png)
 
@@ -72,7 +72,7 @@ NULL = nilai pada field tersebut boleh kosong/tidak diisi.
 
 12. Melakukan Update data pada field.
 
-> Command : **Update table**, **set field='data';**
+> Command : **Update table** | **set field='data';**
 
 ![Screenshot_13](https://user-images.githubusercontent.com/75656539/109268048-18d6ca80-783d-11eb-9f61-d4459c2e8f07.png)
 
