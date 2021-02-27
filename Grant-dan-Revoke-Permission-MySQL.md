@@ -96,3 +96,5 @@ Untuk password nya tidak usah diisi, langsung Enter saja.
 13. Memperbarui data pada field.
 
 ![Screenshot_12](https://user-images.githubusercontent.com/75656539/109306562-ebf0da80-7871-11eb-819b-3cc7f6cec643.png)
+
+Kesimpulan di atas adalah karena saya memberi permission ALL PRIVILEGES pada user, saya dapat melakukan semua command seperti langkah-langkah di atas. Namun jika saya hanya memberi permission select, maka user hanya bisa menampilkan isi data dan tidak dapat membuat, menambahkan, maupun menghapus data pada Database.
